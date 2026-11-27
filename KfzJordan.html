@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KFZ Jordan – Karosserie &amp; Lackierung in Saarlouis-Fraulautern</title>
+  <meta name="description" content="Ihr Meisterbetrieb für Karosseriebau, Unfallinstandsetzung & Fahrzeuglackierung in Saarlouis-Fraulautern. 4,9 ★ auf Google (26 Rezensionen). Faire Preise & persönliche Beratung." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            craft: {
+              50: '#F0F6FC',
+              100: '#E0ECF8',
+              600: '#1D4ED8',
+              700: '#0F4C81',
+              800: '#0B3962',
+            },
+            stonebg: {
+              50: '#F8F9FA',
+              100: '#F1F4F8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Sanfte, natürliche Karten-Schatten */
+    .workshop-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .workshop-card:hover {
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.07);
+      border-color: #CBD5E1;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-700 font-sans antialiased selection:bg-craft-700 selection:text-white overflow-x-hidden">
+
+  <!-- =====================================================================
+       HEADER & NAVIGATION
+  ====================================================================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-craft-700 text-white flex items-center justify-center shadow-sm group-hover:bg-craft-800 transition-colors">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+              <circle cx="7" cy="17" r="2" />
+              <path d="M9 17h6" />
+              <circle cx="17" cy="17" r="2" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-xl sm:text-2xl text-slate-900 tracking-tight block leading-none">
+              KFZ Jordan
+            </span>
+            <span class="text-xs font-medium text-slate-500 block mt-1">
+              Karosserie &amp; Lackierung
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="#leistungen" class="hover:text-craft-700 transition-colors py-2">Leistungen</a>
+          <a href="#ueber-uns" class="hover:text-craft-700 transition-colors py-2">Über uns</a>
+          <a href="#bewertungen" class="hover:text-craft-700 transition-colors py-2">Bewertungen</a>
+          <a href="#kontakt" class="hover:text-craft-700 transition-colors py-2">Kontakt &amp; Anfahrt</a>
+        </nav>
+
+        <!-- Telefon-Button rechts -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="tel:01774529566" class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-craft-700 hover:bg-craft-800 text-white text-sm font-semibold shadow-sm transition-colors">
+            <svg class="w-4 h-4 text-sky-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <span>0177 4529566</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menü-Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Menü öffnen" class="lg:hidden p-3 rounded-xl bg-stonebg-50 border border-slate-200 text-slate-700 hover:bg-slate-100">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="#leistungen" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-stonebg-50">Leistungen</a>
+      <a href="#ueber-uns" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-stonebg-50">Über uns</a>
+      <a href="#bewertungen" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-stonebg-50">Bewertungen (4,9 ★)</a>
+      <a href="#kontakt" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-stonebg-50">Kontakt &amp; Anfahrt</a>
+      <div class="pt-3 grid grid-cols-1 gap-3">
+        <a href="tel:01774529566" class="flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-craft-700 text-white font-semibold">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span>0177 4529566 anrufen</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       HERO-BEREICH (HELL & EINLADEND)
+  ====================================================================== -->
+  <section class="bg-stonebg-50 border-b border-slate-200 py-14 sm:py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Linke Spalte -->
+        <div class="lg:col-span-6 space-y-6">
+          
+          <!-- Badges: Google Bewertung & Live-Öffnungsstatus -->
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#bewertungen" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-xs text-sm font-medium text-slate-700 hover:border-amber-400 transition-colors">
+              <span class="text-amber-500 font-bold">4,9 ★</span>
+              <span>auf Google · 26 Rezensionen</span>
+            </a>
+            <div id="hero-status-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-xs text-xs sm:text-sm font-medium text-slate-700">
+              <span id="hero-status-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              <span id="hero-status-text">Status wird geladen...</span>
+            </div>
+          </div>
+
+          <!-- Headline -->
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[44px] text-slate-900 leading-[1.15] tracking-tight">
+            Ihr Meisterbetrieb für Karosserie &amp; Lackierung in Saarlouis.
+          </h1>
+
+          <!-- Ehrlicher, bodenständiger Subtext -->
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+            Ob Kratzer, Parkdelle, Unfallschaden oder komplette Fahrzeuglackierung: Bei <strong class="font-semibold text-slate-800">KFZ Jordan</strong> in Saarlouis-Fraulautern erwartet Sie saubere Handwerksarbeit, persönliche Beratung ohne Zeitdruck und faire, nachvollziehbare Preise.
+          </p>
+
+          <!-- CTAs -->
+          <div class="pt-2 flex flex-col sm:flex-row gap-3.5">
+            <a href="#kontakt" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-craft-700 hover:bg-craft-800 text-white font-semibold text-base shadow-sm transition-colors">
+              <span>Unverbindlich anfragen</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+
+            <a href="tel:01774529566" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-semibold text-base transition-colors">
+              <svg class="w-4 h-4 text-craft-700" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <span>Jetzt anrufen</span>
+            </a>
+          </div>
+
+          <!-- Vertrauens-Leiste -->
+          <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-craft-700" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Alle Fahrzeugmarken
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-craft-700" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Blitzblanke Übergabe innen &amp; außen
+            </span>
+          </div>
+        </div>
+
+        <!-- Rechte Spalte: Authentisches Werkstatt-/Fahrzeugbild + Info-Karte -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-md">
+            <img
+              src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1100&q=80"
+              alt="Helle, saubere Kfz-Werkstatt und Fahrzeuglackierung bei KFZ Jordan in Saarlouis"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x620/F1F4F8/0F4C81?text=KFZ+Jordan+Meisterbetrieb';"
+              class="w-full h-72 sm:h-96 object-cover object-center"
+            />
+            <!-- Dezente Info-Karte unten -->
+            <div class="bg-white p-4 sm:p-5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-craft-50 text-craft-700 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-display font-bold text-sm sm:text-base text-slate-900">
+                    Meisterqualität &amp; faire Preise
+                  </p>
+                  <p class="text-xs sm:text-sm text-slate-500">
+                    Kohlbrunnenstraße 17, 66740 Saarlouis-Fraulautern
+                  </p>
+                </div>
+              </div>
+              <a href="#kontakt" class="text-xs sm:text-sm font-semibold text-craft-700 hover:text-craft-800 whitespace-nowrap">
+                Anfahrt &amp; Öffnungszeiten &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       LEISTUNGEN (ÜBERSICHTLICHES GRID AUF WEISSEM GRUND)
+  ====================================================================== -->
+  <section id="leistungen" class="bg-white py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Überschrift -->
+      <div class="max-w-2xl mb-12 sm:mb-16">
+        <p class="text-xs font-bold uppercase tracking-wider text-craft-700 mb-2">
+          Unsere Leistungen
+        </p>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight">
+          Fachgerechte Arbeit rund um Karosserie, Lack und Fahrzeugpflege
+        </h2>
+        <p class="mt-3 text-slate-600 text-base leading-relaxed">
+          Wir kümmern uns zuverlässig um kleine Schönheitsfehler ebenso wie um umfangreiche Instandsetzungen – abgestimmt auf Ihr Fahrzeug und Ihr Budget.
+        </p>
+      </div>
+
+      <!-- 3+2 Karten-Raster -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- 1. Karosseriebau & Unfallinstandsetzung -->
+        <div class="workshop-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-craft-50 text-craft-700 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5">
+              Karosseriebau &amp; Unfallinstandsetzung
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Fachgerechtes Ausbeulen, Richten und Instandsetzen von Blech- und Karosserieschäden nach einem Unfall. Wir stellen Passgenauigkeit, Sicherheit und den Wert Ihres Fahrzeugs zuverlässig wieder her.
+            </p>
+          </div>
+          <button type="button" data-service="Karosseriebau & Unfallinstandsetzung" class="select-service-btn inline-flex items-center gap-1.5 text-sm font-semibold text-craft-700 hover:text-craft-800 text-left">
+            <span>Anfrage zu dieser Leistung</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <!-- 2. Fahrzeuglackierung & Beilackierung -->
+        <div class="workshop-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-craft-50 text-craft-700 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5">
+              Fahrzeuglackierung &amp; Beilackierung
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Einzelteil-, Teil- und Komplettlackierungen sowie präzise Beilackierung mit exakter Farbtonanpassung. Für ein sauberes Lackbild ohne sichtbare Farbunterschiede.
+            </p>
+          </div>
+          <button type="button" data-service="Fahrzeuglackierung & Beilackierung" class="select-service-btn inline-flex items-center gap-1.5 text-sm font-semibold text-craft-700 hover:text-craft-800 text-left">
+            <span>Anfrage zu dieser Leistung</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <!-- 3. Smart Repair & Dellenentfernung -->
+        <div class="workshop-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-craft-50 text-craft-700 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5">
+              Smart Repair &amp; Dellenentfernung
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Kleine Kratzer, Parkrempler, Schrammen an der Stoßstange oder Dellen beseitigen wir gezielt und kostensparend – ohne direkt ganze Bauteile austauschen zu müssen.
+            </p>
+          </div>
+          <button type="button" data-service="Smart Repair & Dellenentfernung" class="select-service-btn inline-flex items-center gap-1.5 text-sm font-semibold text-craft-700 hover:text-craft-800 text-left">
+            <span>Anfrage zu dieser Leistung</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <!-- 4. Fahrzeugaufbereitung & Komplettreinigung (innen & außen) -->
+        <div class="workshop-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-craft-50 text-craft-700 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5">
+              Fahrzeugaufbereitung &amp; Komplettreinigung
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Gründliche Pflege für Innenraum und Lack: Politur, Lackpflege und sorgfältige Reinigung innen wie außen – damit Sie Ihr Auto komplett blitzblank zurückerhalten.
+            </p>
+          </div>
+          <button type="button" data-service="Fahrzeugaufbereitung & Komplettreinigung (innen & außen)" class="select-service-btn inline-flex items-center gap-1.5 text-sm font-semibold text-craft-700 hover:text-craft-800 text-left">
+            <span>Anfrage zu dieser Leistung</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <!-- 5. Beratung & Schadensabwicklung -->
+        <div class="workshop-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between md:col-span-2 lg:col-span-2 bg-stonebg-50/60">
+          <div class="flex flex-col sm:flex-row sm:items-start gap-5">
+            <div class="w-12 h-12 rounded-xl bg-craft-700 text-white flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5">
+                Beratung &amp; Schadensabwicklung
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                Wir schauen uns den Schaden gemeinsam vor Ort an, beantworten Ihre Fragen in Ruhe und erstellen Ihnen ein faires, verständliches Angebot. Bei einem Haftpflicht- oder Kaskoschaden unterstützen wir Sie gerne bei der Abwicklung.
+              </p>
+              <button type="button" data-service="Beratung & Schadensabwicklung" class="select-service-btn inline-flex items-center gap-1.5 text-sm font-semibold text-craft-700 hover:text-craft-800">
+                <span>Anfrage zu dieser Leistung</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       ÜBER UNS / WARUM KFZ JORDAN (HELLER ABSCHNITT MIT BODENSTÄNDIGEN WERTEN)
+  ====================================================================== -->
+  <section id="ueber-uns" class="bg-stonebg-100 border-y border-slate-200 py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        
+        <!-- Linke Bild-Kachel -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=900&q=80"
+              alt="Sorgfältige Fahrzeugpflege und Lackfinish bei KFZ Jordan"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/FFFFFF/0F4C81?text=Saubere+Handwerksarbeit';"
+              class="w-full h-72 sm:h-80 object-cover"
+            />
+            <div class="p-5 bg-white">
+              <p class="font-display font-bold text-slate-900 text-base">
+                Ehrliches Handwerk in Saarlouis-Fraulautern
+              </p>
+              <p class="text-sm text-slate-600 mt-1">
+                „Man wird hier wirklich als geschätzter Kunde behandelt.“ – Auszug aus unseren Google-Bewertungen.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rechte Werte-Spalte -->
+        <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-craft-700 mb-2">
+              Warum KFZ Jordan
+            </p>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight">
+              So arbeiten wir für Sie und Ihr Fahrzeug
+            </h2>
+            <p class="mt-3 text-slate-600 text-base leading-relaxed">
+              Ein Werkstattbesuch ist Vertrauenssache. Deshalb legen wir großen Wert auf offene Kommunikation, handwerkliche Sorgfalt und einen Service, bei dem Sie sich gut aufgehoben fühlen.
+            </p>
+          </div>
+
+          <!-- 4 Bodenständige Werte -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+            
+            <div class="bg-white rounded-xl p-5 border border-slate-200">
+              <div class="w-9 h-9 rounded-lg bg-craft-50 text-craft-700 flex items-center justify-center mb-3 font-bold">
+                1
+              </div>
+              <h3 class="font-display font-bold text-base text-slate-900 mb-1.5">
+                Persönliche Beratung vom Chef &amp; Team
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Wir nehmen uns sowohl telefonisch als auch vor Ort Zeit, um Ihre Fragen verständlich zu beantworten und die beste Lösung zu finden.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-5 border border-slate-200">
+              <div class="w-9 h-9 rounded-lg bg-craft-50 text-craft-700 flex items-center justify-center mb-3 font-bold">
+                2
+              </div>
+              <h3 class="font-display font-bold text-base text-slate-900 mb-1.5">
+                Faire &amp; transparente Angebote
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Klare Kostenvoranschläge ohne versteckte Kosten – ehrlich kalkuliert und individuell auf den tatsächlichen Reparaturbedarf abgestimmt.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-5 border border-slate-200">
+              <div class="w-9 h-9 rounded-lg bg-craft-50 text-craft-700 flex items-center justify-center mb-3 font-bold">
+                3
+              </div>
+              <h3 class="font-display font-bold text-base text-slate-900 mb-1.5">
+                Saubere Werkstatt &amp; zügige Abwicklung
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                In unserer gepflegten Werkstatt arbeiten wir strukturiert, ordentlich und verlässlich, damit Sie Ihr Fahrzeug pünktlich zurückhaben.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-5 border border-slate-200">
+              <div class="w-9 h-9 rounded-lg bg-craft-50 text-craft-700 flex items-center justify-center mb-3 font-bold">
+                4
+              </div>
+              <h3 class="font-display font-bold text-base text-slate-900 mb-1.5">
+                Blitzblanke Übergabe innen &amp; außen
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Nach Abschluss der Lackier- oder Karosseriearbeiten übergeben wir Ihnen Ihr Auto sauber gereinigt – innen wie außen.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       ECHTE GOOGLE-REZENSIONEN
+  ====================================================================== -->
+  <section id="bewertungen" class="bg-white py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Header & Google-Bewertungs-Kasten -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-craft-700 mb-2">
+            Kundenstimmen
+          </p>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight">
+            Was unsere Kunden über uns sagen
+          </h2>
+          <p class="mt-2.5 text-slate-600 text-base max-w-2xl">
+            Echte Bewertungen von Autofahrerinnen und Autofahrern aus Saarlouis und der Region.
+          </p>
+        </div>
+
+        <!-- Google Score Box -->
+        <div class="bg-stonebg-50 border border-slate-200 rounded-2xl px-5 py-4 flex items-center gap-4 shrink-0">
+          <div class="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-extrabold text-2xl text-slate-900">4,9</span>
+              <span class="text-amber-500 text-base tracking-wide" aria-label="4,9 von 5 Sternen">★★★★★</span>
+            </div>
+            <p class="text-xs text-slate-600 mt-0.5">
+              Gesamtbewertung aus <strong class="font-semibold text-slate-800">26 Rezensionen</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Echte Rezensionen -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <!-- Rezension 1: Jessica Maxim -->
+        <article class="workshop-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-500 text-base tracking-wider" aria-label="5 von 5 Sternen">★★★★★</span>
+              <span class="text-xs text-slate-400 font-medium">5/5 · vor 6 Monaten</span>
+            </div>
+            <blockquote class="text-slate-700 text-sm sm:text-base leading-relaxed">
+              „Auto wurde zum Lackieren abgegeben und mir komplette Blitzblank von innen sowie von außen übergeben. Super zufrieden!! Vielen Dank“
+            </blockquote>
+          </div>
+          <div class="flex items-center gap-3 pt-5 mt-6 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full bg-craft-100 text-craft-700 font-display font-bold flex items-center justify-center text-sm shrink-0">
+              JM
+            </div>
+            <div>
+              <p class="font-semibold text-slate-900 text-sm">Jessica Maxim</p>
+              <p class="text-xs text-slate-500">Google Rezension</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Rezension 2: Calogero Favata -->
+        <article class="workshop-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between bg-stonebg-50/40">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-amber-500 text-base tracking-wider" aria-label="5 von 5 Sternen">★★★★★</span>
+              <span class="text-xs text-slate-400 font-medium">5/5 · vor einem Jahr</span>
+            </div>
+            <blockquote class="text-slate-700 text-sm sm:text-base leading-relaxed">
+              „Super zufrieden! Zum 1 mal habe Ich mein Auto bei Karosseriebau KFZ Jordan in Reparatur abgegeben und ich bin sehr positiv überrascht. Die Arbeiten am Auto waren ordentlich, ohne Beanstandungen. Generell muss man einfach sagen, dass man hier wirklich als geschätzter Kunde behandelt wird. Man nimmt sich sowohl telefonisch als vor Ort Zeit um Fragen zu beantworten, die Angebote und Preise sind super fair. Leider ist das heutzutage nicht mehr selbstverständlich.“
+            </blockquote>
+          </div>
+          <div class="flex items-center gap-3 pt-5 mt-6 border-t border-slate-200/70">
+            <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-800 font-display font-bold flex items-center justify-center text-sm shrink-0">
+              CF
+            </div>
+            <div>
+              <p class="font-semibold text-slate-900 text-sm">Calogero Favata</p>
+              <p class="text-xs text-slate-500">Local Guide · 45 Rezensionen</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Rezension 3: Wlad Krupnik -->
+        <article class="workshop-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-500 text-base tracking-wider" aria-label="5 von 5 Sternen">★★★★★</span>
+              <span class="text-xs text-slate-400 font-medium">5/5 · vor 7 Jahren</span>
+            </div>
+            <blockquote class="text-slate-700 text-sm sm:text-base leading-relaxed">
+              „Hervorragende Qualität zu fairen Preisen. Gute und schnelle Abwicklung, die Arbeit wurde perfekt und absolut Profihaft ausgeführt. Dazu sehr kompetenter Chef und Mitarbeiter. Sehr saubere Werkstatt Kann ich nur weiter empfehlen! Danke!“
+            </blockquote>
+          </div>
+          <div class="flex items-center gap-3 pt-5 mt-6 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full bg-slate-200 text-slate-700 font-display font-bold flex items-center justify-center text-sm shrink-0">
+              WK
+            </div>
+            <div>
+              <p class="font-semibold text-slate-900 text-sm">Wlad Krupnik</p>
+              <p class="text-xs text-slate-500">Google Rezension</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       KONTAKT, ÖFFNUNGSZEITEN & ANFAHRT (2-SPALTEN-LAYOUT)
+  ====================================================================== -->
+  <section id="kontakt" class="bg-stonebg-50 border-t border-slate-200 py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-2xl mb-12">
+        <p class="text-xs font-bold uppercase tracking-wider text-craft-700 mb-2">
+          Kontakt &amp; Anfahrt
+        </p>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight">
+          Schreiben Sie uns oder kommen Sie direkt vorbei
+        </h2>
+        <p class="mt-3 text-slate-600 text-base">
+          Sie möchten einen Termin vereinbaren oder wünschen eine erste Einschätzung zu einem Schaden? Nutzen Sie einfach unser Formular oder rufen Sie uns direkt an.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        
+        <!-- Linke Spalte (7/12): Freundliches Anfrageformular -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-xs p-6 sm:p-8">
+          <h3 class="font-display font-bold text-xl sm:text-2xl text-slate-900 mb-2">
+            Unverbindliche Termin- &amp; Preisanfrage
+          </h3>
+          <p class="text-sm text-slate-600 mb-6">
+            Füllen Sie die Felder aus – wir melden uns zeitnah bei Ihnen zurück.
+          </p>
+
+          <!-- Bestätigungsbox (nach Absenden) -->
+          <div id="form-success-box" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 p-5 mb-6">
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <div class="space-y-1.5">
+                <h4 class="font-display font-bold text-base text-slate-900">
+                  Vielen Dank, Ihre Anfrage ist eingegangen!
+                </h4>
+                <p id="form-success-summary" class="text-sm text-slate-700 leading-relaxed"></p>
+                <p class="text-xs text-slate-500 pt-1">
+                  Bei dringenden Rückfragen erreichen Sie uns während der Öffnungszeiten direkt unter 
+                  <a href="tel:01774529566" class="font-semibold text-craft-700 underline">0177 4529566</a>.
+                </p>
+                <div class="pt-2">
+                  <button type="button" id="reset-form-btn" class="inline-flex items-center px-3.5 py-2 rounded-lg bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700 border border-slate-300 transition-colors">
+                    Neue Anfrage schreiben
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fehlerhinweis (statt alert()) -->
+          <div id="form-error-box" class="hidden rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 mb-5 text-sm text-rose-800 flex items-center gap-2.5">
+            <svg class="w-5 h-5 text-rose-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span id="form-error-text">Bitte füllen Sie alle Pflichtfelder aus.</span>
+          </div>
+
+          <!-- Formular -->
+          <form id="booking-form" novalidate class="space-y-5">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="name-input" class="block text-sm font-medium text-slate-800 mb-1.5">
+                  Ihr Name <span class="text-rose-600">*</span>
+                </label>
+                <input type="text" id="name-input" name="name" placeholder="Max Mustermann" required class="w-full rounded-xl bg-white border border-slate-300 focus:border-craft-700 focus:ring-2 focus:ring-craft-700/15 text-slate-900 placeholder-slate-400 px-4 py-3 text-sm outline-none transition-all" />
+              </div>
+
+              <div>
+                <label for="contact-input" class="block text-sm font-medium text-slate-800 mb-1.5">
+                  Telefon oder E-Mail <span class="text-rose-600">*</span>
+                </label>
+                <input type="text" id="contact-input" name="contact" placeholder="0171 1234567 oder E-Mail" required class="w-full rounded-xl bg-white border border-slate-300 focus:border-craft-700 focus:ring-2 focus:ring-craft-700/15 text-slate-900 placeholder-slate-400 px-4 py-3 text-sm outline-none transition-all" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="vehicle-input" class="block text-sm font-medium text-slate-800 mb-1.5">
+                  Fahrzeugmodell <span class="text-rose-600">*</span>
+                </label>
+                <input type="text" id="vehicle-input" name="vehicle" placeholder="z. B. VW Golf, Audi A4, Mercedes C-Klasse" required class="w-full rounded-xl bg-white border border-slate-300 focus:border-craft-700 focus:ring-2 focus:ring-craft-700/15 text-slate-900 placeholder-slate-400 px-4 py-3 text-sm outline-none transition-all" />
+              </div>
+
+              <div>
+                <label for="service-select" class="block text-sm font-medium text-slate-800 mb-1.5">
+                  Gewünschte Leistung
+                </label>
+                <select id="service-select" name="service" class="w-full rounded-xl bg-white border border-slate-300 focus:border-craft-700 focus:ring-2 focus:ring-craft-700/15 text-slate-900 px-4 py-3 text-sm outline-none transition-all">
+                  <option value="Karosseriebau & Unfallinstandsetzung">Karosseriebau &amp; Unfallinstandsetzung</option>
+                  <option value="Fahrzeuglackierung & Beilackierung">Fahrzeuglackierung &amp; Beilackierung</option>
+                  <option value="Smart Repair & Dellenentfernung">Smart Repair &amp; Dellenentfernung</option>
+                  <option value="Fahrzeugaufbereitung & Komplettreinigung (innen & außen)">Fahrzeugaufbereitung &amp; Komplettreinigung</option>
+                  <option value="Beratung & Schadensabwicklung">Beratung &amp; Schadensabwicklung</option>
+                  <option value="Sonstiges Anliegen">Sonstiges Anliegen</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message-input" class="block text-sm font-medium text-slate-800 mb-1.5">
+                Nachricht / Schadensbeschreibung
+              </label>
+              <textarea id="message-input" name="message" rows="4" placeholder="Beschreiben Sie kurz Ihr Anliegen (z. B. Kratzer an der Stoßstange, Delle in der Tür oder Wunschzeitraum)..." class="w-full rounded-xl bg-white border border-slate-300 focus:border-craft-700 focus:ring-2 focus:ring-craft-700/15 text-slate-900 placeholder-slate-400 px-4 py-3 text-sm outline-none transition-all"></textarea>
+            </div>
+
+            <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-craft-700 hover:bg-craft-800 text-white font-semibold text-sm sm:text-base shadow-sm transition-colors">
+              <span>Anfrage absenden</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
+
+            <p class="text-xs text-slate-500">
+              Ihre Angaben werden vertraulich behandelt und ausschließlich zur Beantwortung Ihrer Anfrage verwendet.
+            </p>
+          </form>
+        </div>
+
+        <!-- Rechte Spalte (5/12): Kontaktdaten, Öffnungszeiten & Standortkarte -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Kontaktdaten-Karte -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-xs p-6">
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-4">
+              Kontaktdaten &amp; Adresse
+            </h3>
+            <div class="space-y-3.5 text-sm">
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-craft-700 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <div>
+                  <p class="font-semibold text-slate-900">KFZ Jordan – Karosserie &amp; Lackierung</p>
+                  <p class="text-slate-600">Kohlbrunnenstraße 17</p>
+                  <p class="text-slate-600">66740 Saarlouis-Fraulautern</p>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-craft-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                <div class="flex flex-wrap items-center gap-3">
+                  <a href="tel:01774529566" class="font-bold text-base text-craft-700 hover:underline">
+                    0177 4529566
+                  </a>
+                  <button type="button" id="copy-phone-btn" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-stonebg-50 hover:bg-slate-100 border border-slate-200 text-xs font-medium text-slate-700 transition-colors">
+                    <span id="copy-phone-text">Nummer kopieren</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Öffnungszeiten-Tabelle -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-xs p-6">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <h3 class="font-display font-bold text-lg text-slate-900">Öffnungszeiten</h3>
+              <span id="hours-live-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                <span id="hours-live-dot" class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span id="hours-live-text">Aktuell geöffnet</span>
+              </span>
+            </div>
+
+            <ul id="opening-hours-list" class="divide-y divide-slate-100 text-sm">
+              <li data-day="1" class="py-2.5 flex justify-between items-center text-slate-600">
+                <span class="day-name">Montag</span>
+                <span class="font-medium text-slate-900">08:00 – 17:00 Uhr</span>
+              </li>
+              <li data-day="2" class="py-2.5 flex justify-between items-center text-slate-600">
+                <span class="day-name">Dienstag</span>
+                <span class="font-medium text-slate-900">08:00 – 17:00 Uhr</span>
+              </li>
+              <li data-day="3" class="py-2.5 flex justify-between items-center text-slate-600">
+                <span class="day-name">Mittwoch</span>
+                <span class="font-medium text-slate-900">08:00 – 17:00 Uhr</span>
+              </li>
+              <li data-day="4" class="py-2.5 flex justify-between items-center text-slate-600">
+                <span class="day-name">Donnerstag</span>
+                <span class="font-medium text-slate-900">08:00 – 17:00 Uhr</span>
+              </li>
+              <li data-day="5" class="py-2.5 flex justify-between items-center text-slate-600">
+                <span class="day-name">Freitag</span>
+                <span class="font-medium text-slate-900">08:00 – 17:00 Uhr</span>
+              </li>
+              <li data-day="6" class="py-2.5 flex justify-between items-center text-slate-600">
+                <span class="day-name">Samstag</span>
+                <span class="font-medium text-slate-900">08:00 – 14:00 Uhr</span>
+              </li>
+              <li data-day="0" class="py-2.5 flex justify-between items-center text-slate-500">
+                <span class="day-name">Sonntag</span>
+                <span class="font-medium text-rose-600">Geschlossen</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Eingebettete Standortkarte & Routenlink -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
+            <div class="h-48 w-full bg-stonebg-100 relative">
+              <iframe
+                title="Standortkarte KFZ Jordan Saarlouis-Fraulautern"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=6.7745%2C49.3145%2C6.7905%2C49.3225&amp;layer=mapnik&amp;marker=49.3185%2C6.7825"
+                class="w-full h-full border-0"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white border-t border-slate-200">
+              <span class="text-xs text-slate-500">Kohlbrunnenstraße 17, Saarlouis</span>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Kohlbrunnenstra%C3%9Fe+17%2C+66740+Saarlouis-Fraulautern"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-craft-50 hover:bg-craft-100 text-craft-700 text-xs sm:text-sm font-semibold transition-colors"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                </svg>
+                <span>Route in Google Maps öffnen</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       KOMPAKTER HELLER FOOTER
+  ====================================================================== -->
+  <footer class="bg-white border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        
+        <div class="space-y-1">
+          <p class="font-display font-bold text-base text-slate-900">
+            KFZ Jordan – Karosserie &amp; Lackierung
+          </p>
+          <p class="text-xs sm:text-sm text-slate-600">
+            Kohlbrunnenstraße 17, 66740 Saarlouis-Fraulautern · Tel.: <a href="tel:01774529566" class="font-medium text-craft-700 hover:underline">0177 4529566</a>
+          </p>
+          <p class="text-xs text-slate-500">
+            Öffnungszeiten: Mo–Fr 08:00–17:00 Uhr · Sa 08:00–14:00 Uhr · So Geschlossen
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6 text-sm text-slate-600">
+          <button type="button" data-modal="impressum-modal" class="open-legal-modal hover:text-craft-700 transition-colors">
+            Impressum
+          </button>
+          <button type="button" data-modal="datenschutz-modal" class="open-legal-modal hover:text-craft-700 transition-colors">
+            Datenschutz
+          </button>
+          <span class="text-xs text-slate-400">
+            &copy; <span id="current-year">2026</span> KFZ Jordan
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODALS FÜR IMPRESSUM & DATENSCHUTZ
+  ====================================================================== -->
+  <!-- Impressum Modal -->
+  <div id="impressum-modal" class="legal-modal hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white border border-slate-200 rounded-2xl max-w-xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 shadow-xl">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
+        <h3 class="font-display font-bold text-xl text-slate-900">Impressum</h3>
+        <button type="button" class="close-legal-modal p-2 rounded-lg bg-stonebg-50 text-slate-600 hover:text-slate-900" aria-label="Schließen">
+          ✕
+        </button>
+      </div>
+      <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+        <p><strong class="text-slate-900">Angaben gemäß § 5 DDG:</strong><br />
+        KFZ Jordan – Karosserie &amp; Lackierung<br />
+        Kohlbrunnenstraße 17<br />
+        66740 Saarlouis-Fraulautern</p>
+
+        <p><strong class="text-slate-900">Kontakt:</strong><br />
+        Telefon: 0177 4529566</p>
+
+        <p><strong class="text-slate-900">Tätigkeitsbereich:</strong><br />
+        Fachwerkstatt für Karosseriebau, Unfallinstandsetzung, Fahrzeuglackierung und Fahrzeugaufbereitung.</p>
+
+        <p class="text-xs text-slate-500 pt-2 border-t border-slate-200">
+          Hinweis: Bitte ergänzen Sie vor dem Live-Gang Ihre vollständigen Kammer- und Steuerangaben (Handwerkskammer des Saarlandes).
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Datenschutz Modal -->
+  <div id="datenschutz-modal" class="legal-modal hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white border border-slate-200 rounded-2xl max-w-xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 shadow-xl">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
+        <h3 class="font-display font-bold text-xl text-slate-900">Datenschutzerklärung</h3>
+        <button type="button" class="close-legal-modal p-2 rounded-lg bg-stonebg-50 text-slate-600 hover:text-slate-900" aria-label="Schließen">
+          ✕
+        </button>
+      </div>
+      <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+        <p><strong class="text-slate-900">1. Datenschutz auf einen Blick</strong><br />
+        Der Schutz Ihrer persönlichen Daten ist uns ein wichtiges Anliegen. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften (DSGVO).</p>
+
+        <p><strong class="text-slate-900">2. Kontaktformular</strong><br />
+        Wenn Sie uns über das Kontaktformular eine Anfrage senden, werden Ihre Angaben inklusive der angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für Anschlussfragen gespeichert. Eine Weitergabe an Dritte erfolgt nicht ohne Ihre Einwilligung.</p>
+
+        <p><strong class="text-slate-900">3. Verantwortliche Stelle</strong><br />
+        KFZ Jordan – Karosserie &amp; Lackierung, Kohlbrunnenstraße 17, 66740 Saarlouis-Fraulautern, Tel.: 0177 4529566.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: LIVE-ÖFFNUNGSZEITEN, LEISTUNGSAUSWAHL & FORMULAR
+  ====================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Aktuelles Jahr setzen
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // 1. Mobile Navigation
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      function toggleMobileMenu() {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden', !isHidden);
+        iconClose.classList.toggle('hidden', isHidden);
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+      }
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          if (!mobileMenu.classList.contains('hidden')) {
+            toggleMobileMenu();
+          }
+        });
+      });
+
+      // 2. Live-Öffnungszeiten-Status (Zeitzone Europe/Berlin)
+      function updateOpeningStatus() {
+        try {
+          const now = new Date();
+          const berlinString = now.toLocaleString('en-US', { timeZone: 'Europe/Berlin' });
+          const berlinDate = new Date(berlinString);
+          const day = berlinDate.getDay(); // 0 = So, 1 = Mo, ..., 6 = Sa
+          const currentMinutes = berlinDate.getHours() * 60 + berlinDate.getMinutes();
+
+          let isOpen = false;
+          let statusLabel = 'Aktuell geschlossen';
+
+          if (day >= 1 && day <= 5) {
+            if (currentMinutes >= 8 * 60 && currentMinutes < 17 * 60) {
+              isOpen = true;
+              statusLabel = 'Aktuell geöffnet · bis 17:00 Uhr';
+            } else if (currentMinutes < 8 * 60) {
+              statusLabel = 'Geschlossen · öffnet um 08:00 Uhr';
+            } else {
+              statusLabel = day === 5
+                ? 'Geschlossen · öffnet Sa um 08:00 Uhr'
+                : 'Geschlossen · öffnet morgen um 08:00 Uhr';
+            }
+          } else if (day === 6) {
+            if (currentMinutes >= 8 * 60 && currentMinutes < 14 * 60) {
+              isOpen = true;
+              statusLabel = 'Aktuell geöffnet · bis 14:00 Uhr';
+            } else if (currentMinutes < 8 * 60) {
+              statusLabel = 'Geschlossen · öffnet um 08:00 Uhr';
+            } else {
+              statusLabel = 'Geschlossen · öffnet Mo um 08:00 Uhr';
+            }
+          } else {
+            statusLabel = 'Geschlossen · öffnet Mo um 08:00 Uhr';
+          }
+
+          // Hero Status-Pill
+          const heroDot = document.getElementById('hero-status-dot');
+          const heroText = document.getElementById('hero-status-text');
+          if (heroDot && heroText) {
+            heroText.textContent = statusLabel;
+            heroDot.className = isOpen
+              ? 'w-2.5 h-2.5 rounded-full bg-emerald-500'
+              : 'w-2.5 h-2.5 rounded-full bg-rose-500';
+          }
+
+          // Kontakt-Karte Status-Pill
+          const cardBadge = document.getElementById('hours-live-badge');
+          const cardDot = document.getElementById('hours-live-dot');
+          const cardText = document.getElementById('hours-live-text');
+          if (cardBadge && cardDot && cardText) {
+            cardText.textContent = isOpen ? 'Aktuell geöffnet' : 'Aktuell geschlossen';
+            if (isOpen) {
+              cardBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200';
+              cardDot.className = 'w-2 h-2 rounded-full bg-emerald-500';
+            } else {
+              cardBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200';
+              cardDot.className = 'w-2 h-2 rounded-full bg-rose-500';
+            }
+          }
+
+          // Heutigen Wochentag hervorheben
+          document.querySelectorAll('#opening-hours-list li').forEach(li => {
+            const liDay = parseInt(li.getAttribute('data-day'), 10);
+            if (liDay === day) {
+              li.classList.add('bg-craft-50', 'px-2.5', 'rounded-lg', 'font-semibold');
+              const dayNameEl = li.querySelector('.day-name');
+              if (dayNameEl && !dayNameEl.textContent.includes('(Heute)')) {
+                dayNameEl.textContent += ' (Heute)';
+                dayNameEl.classList.add('text-craft-700');
+              }
+            }
+          });
+        } catch (err) {
+          console.error('Fehler beim Status-Update:', err);
+        }
+      }
+
+      updateOpeningStatus();
+      setInterval(updateOpeningStatus, 60000);
+
+      // 3. Leistungskarte -> Formular vorausfüllen
+      const serviceSelect = document.getElementById('service-select');
+      const kontaktSection = document.getElementById('kontakt');
+
+      document.querySelectorAll('.select-service-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const chosenService = btn.getAttribute('data-service');
+          if (serviceSelect && chosenService) {
+            serviceSelect.value = chosenService;
+          }
+          if (kontaktSection) {
+            kontaktSection.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      // 4. Anfrageformular absenden & bestätigen
+      const bookingForm = document.getElementById('booking-form');
+      const successBox = document.getElementById('form-success-box');
+      const successSummary = document.getElementById('form-success-summary');
+      const errorBox = document.getElementById('form-error-box');
+      const errorText = document.getElementById('form-error-text');
+      const resetFormBtn = document.getElementById('reset-form-btn');
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          errorBox.classList.add('hidden');
+
+          const name = document.getElementById('name-input').value.trim();
+          const contact = document.getElementById('contact-input').value.trim();
+          const vehicle = document.getElementById('vehicle-input').value.trim();
+          const service = document.getElementById('service-select').value.trim();
+
+          if (!name || !contact || !vehicle) {
+            errorText.textContent = 'Bitte geben Sie Ihren Namen, eine Rückrufmöglichkeit (Telefon/E-Mail) sowie Ihr Fahrzeugmodell an.';
+            errorBox.classList.remove('hidden');
+            return;
+          }
+
+          successSummary.textContent = `Hallo ${name}, wir haben Ihre Anfrage zu „${service}“ für Ihr Fahrzeug (${vehicle}) erhalten und melden uns kurzfristig unter ${contact} bei Ihnen.`;
+          bookingForm.classList.add('hidden');
+          successBox.classList.remove('hidden');
+        });
+      }
+
+      if (resetFormBtn) {
+        resetFormBtn.addEventListener('click', () => {
+          bookingForm.reset();
+          successBox.classList.add('hidden');
+          bookingForm.classList.remove('hidden');
+        });
+      }
+
+      // 5. Telefonnummer kopieren
+      const copyPhoneBtn = document.getElementById('copy-phone-btn');
+      const copyPhoneText = document.getElementById('copy-phone-text');
+
+      if (copyPhoneBtn && copyPhoneText) {
+        copyPhoneBtn.addEventListener('click', () => {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = '0177 4529566';
+          tempInput.style.position = 'fixed';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+
+          try {
+            document.execCommand('copy');
+            copyPhoneText.textContent = 'Kopiert!';
+            copyPhoneBtn.classList.add('border-emerald-300', 'text-emerald-700', 'bg-emerald-50');
+            setTimeout(() => {
+              copyPhoneText.textContent = 'Nummer kopieren';
+              copyPhoneBtn.classList.remove('border-emerald-300', 'text-emerald-700', 'bg-emerald-50');
+            }, 2500);
+          } catch (err) {
+            console.error('Kopieren fehlgeschlagen:', err);
+          } finally {
+            document.body.removeChild(tempInput);
+          }
+        });
+      }
+
+      // 6. Impressum & Datenschutz Modals
+      document.querySelectorAll('.open-legal-modal').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const modalId = btn.getAttribute('data-modal');
+          const modal = document.getElementById(modalId);
+          if (modal) modal.classList.remove('hidden');
+        });
+      });
+
+      document.querySelectorAll('.close-legal-modal').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const modal = btn.closest('.legal-modal');
+          if (modal) modal.classList.add('hidden');
+        });
+      });
+
+      document.querySelectorAll('.legal-modal').forEach(modal => {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) {
+            modal.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
